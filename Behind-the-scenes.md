@@ -1,0 +1,1 @@
+All the shapes are drawn starting from their origins.
