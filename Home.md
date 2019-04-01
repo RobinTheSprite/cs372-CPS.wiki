@@ -9,7 +9,7 @@ Compile the project by running `make` in the build directoy.
 
 This compiles two binaries test_cps and example_cps.
 
-## Documentation
+# Documentation
 
 The entire project is encapsulated in a namespace named `cps`.
 
@@ -21,7 +21,7 @@ The entire project is encapsulated in a namespace named `cps`.
 | SHOWPAGE    | const string | "showpage" |
 | INCH        | const double | 72.0 |
 
-### Shape
+## Shape
 
 Is an abstract class.
 
@@ -74,7 +74,7 @@ Inherits from Shape.
 ### Skyline
 
 
-### CompoundShape
+## CompoundShape
 
 Inherits from Shape.
 
@@ -102,7 +102,5 @@ Overrides set_height and set_width to do nothing.
 Makes get_width and get_height pure virtual functions.
 
 ### LayeredShapes, HorizontalShapes, and VerticalShapes
-
-Overrides get_width, get_height, and generate.
 
 Constructor takes a vector of unique_ptrs to Shapes(vector<Shape_ptr>).
