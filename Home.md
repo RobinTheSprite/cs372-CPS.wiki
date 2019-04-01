@@ -91,7 +91,7 @@ Is an abstract class.
 | const_iterator begin() const                          |             |
 | const_iterator end() const                            |             |
 
-Defines two scoped name spcifiers
+Defines two scoped name specifiers
 
 `iterator = std::vector<Shape_ptr>::iterator`
 
@@ -109,3 +109,5 @@ Constructor takes a vector of unique_ptrs to Shapes(vector<Shape_ptr>).
 ### Scaled
 
 Inherits from CompoundShape.
+
+Constructor takes a pointer to a compound shape (`unique_ptr<CompoundShape>` or `shared_ptr<CompoundShape>`)
