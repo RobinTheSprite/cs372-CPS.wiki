@@ -73,6 +73,9 @@ Inherits from Shape.
 
 ### Skyline
 
+Inherits from Shape.
+
+Constructor takes the number of buildings.
 
 ## CompoundShape
 
