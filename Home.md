@@ -1,6 +1,6 @@
 # Welcome to the cs372-CPS wiki!
 
-The shapes generate a stringstream that the user is responsible for piping into a file. The user is also responsible for adding the "%!" as the first line and "showpage" where the user wants a new page.
+This is a domain specific language called cps("C++ to PostScript"). It is an abstraction over postscript which allows the user to ineract with it in simpler terms using C++. Clients can use this library to generate PostScript fragments. These fragments can easily be concatonated and outputed to a file. Refere to the example program for help.
 
 ## Build Instructions
 In a build directory run `cmake` on CMakeLists.txt.
@@ -11,7 +11,7 @@ This compiles two binaries test_cps and example_cps.
 
 ## Documentation
 
-The entire project is encapsulated in a namespace named `cps`
+The entire project is encapsulated in a namespace named `cps`.
 
 ### Namespace Constants
 
@@ -31,6 +31,10 @@ The entire project is encapsulated in a namespace named `cps`
 | virtual void set_height(double height)  |             |
 | virtual void set_width(double width)    |             |
 | virtual std::stringstream generate()=0  |             |
+
+Defines a scoped name spcifier
+
+`Shape_ptr = std::unique_ptr<Shape>`
 
 ### Circle
 
@@ -56,6 +60,18 @@ Constructor takes number of sides and side length.
 
 Inherits from Polygon.
 
+Constructor takes a side length.
+
+### Rotated
+
+Inherits from Shape.
+
+### Scaled
+
+
+### Skyline
+
+
 ### CompoundShape
 
 Inherits from Shape
@@ -70,3 +86,19 @@ Inherits from Shape
 | iterator end()                                        |             |
 | const_iterator begin() const                          |             |
 | const_iterator end() const                            |             |
+
+Defines two scoped name spcifiers
+
+`iterator = std::vector<Shape_ptr>::iterator`
+
+`const_iterator = std::vector<Shape_ptr>::const_iterator`
+
+Overrides set_height and set_width to do nothing.
+
+Makes get_width and get_height pure virtual functions.
+
+### LayeredShapes, HorizontalShapes, and VerticalShapes
+
+Overrides get_width, get_height, and generate.
+
+Constructor takes a vector of unique_ptrs to Shapes(vector<Shape_ptr>).
