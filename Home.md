@@ -23,6 +23,8 @@ The entire project is encapsulated in a namespace named `cps`.
 
 ### Shape
 
+Is an abstract class.
+
 | Public Methods                          | Description | 
 |:--------------------------------------- |:----------- |
 | virtual ~Shape()                        | stuff       |
@@ -74,7 +76,9 @@ Inherits from Shape.
 
 ### CompoundShape
 
-Inherits from Shape
+Inherits from Shape.
+
+Is an abstract class.
 
 | Public Methods                                        | Description | 
 |:------------------------------------------------------|:----------- |
