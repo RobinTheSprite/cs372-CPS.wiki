@@ -15,11 +15,11 @@ The entire project is encapsulated in a namespace named `cps`.
 
 ### Namespace Constants
 
-| Name        | Type   | Value |
-|:----------- |:------:|:----- |
-| START_FILE  | string | "%!PS" |
-| SHOWPAGE    | string | "showpage" |
-| INCH        | double | 72.0 |
+| Name        | Type         | Value |
+|:----------- |:------------:|:----- |
+| START_FILE  | const string | "%!PS" |
+| SHOWPAGE    | const string | "showpage" |
+| INCH        | const double | 72.0 |
 
 ### Shape
 
