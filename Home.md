@@ -68,10 +68,6 @@ Constructor takes a side length.
 
 Inherits from Shape.
 
-### Scaled
-
-Inherits from Shape.
-
 ### Skyline
 
 Inherits from Shape.
@@ -108,3 +104,8 @@ Makes get_width and get_height pure virtual functions.
 ### LayeredShapes, HorizontalShapes, and VerticalShapes
 
 Constructor takes a vector of unique_ptrs to Shapes(vector<Shape_ptr>).
+
+
+### Scaled
+
+Inherits from CompoundShape.
