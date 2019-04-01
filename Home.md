@@ -70,6 +70,7 @@ Inherits from Shape.
 
 ### Scaled
 
+Inherits from Shape.
 
 ### Skyline
 
