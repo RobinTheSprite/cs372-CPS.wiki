@@ -25,14 +25,14 @@ The entire project is encapsulated in a namespace named `cps`.
 
 Is an abstract class.
 
-| Public Methods                          | Description | 
-|:--------------------------------------- |:----------- |
-| virtual ~Shape()                        | stuff       |
-| virtual double get_height() const       |             |
-| virtual double get_width() const        |             |
-| virtual void set_height(double height)  |             |
-| virtual void set_width(double width)    |             |
-| virtual std::stringstream generate()=0  |             |
+| Public Methods                          |
+|:--------------------------------------- |
+| virtual ~Shape()                        |
+| virtual double get_height() const       |
+| virtual double get_width() const        |
+| virtual void set_height(double height)  |
+| virtual void set_width(double width)    |
+| virtual std::stringstream generate()=0  |
 
 Defines a scoped name spcifier
 
@@ -80,16 +80,16 @@ Inherits from Shape.
 
 Is an abstract class.
 
-| Public Methods                                        | Description | 
-|:------------------------------------------------------|:----------- |
-| explicit CompoundShape(std::vector<Shape_ptr> shapes) | stuff       |
-| virtual ~CompoundShape()                              |             |
-| void pushShape(Shape_ptr shape)                       |             |
-| size_t get_numShapes() const                          |             |
-| iterator begin()                                      |             |
-| iterator end()                                        |             |
-| const_iterator begin() const                          |             |
-| const_iterator end() const                            |             |
+| Public Methods                                        |
+|:------------------------------------------------------|
+| explicit CompoundShape(std::vector<Shape_ptr> shapes) |
+| virtual ~CompoundShape()                              |
+| void pushShape(Shape_ptr shape)                       |
+| size_t get_numShapes() const                          |
+| iterator begin()                                      |
+| iterator end()                                        |
+| const_iterator begin() const                          |
+| const_iterator end() const                            |
 
 Defines two scoped name specifiers
 
