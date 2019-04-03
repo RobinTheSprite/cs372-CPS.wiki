@@ -21,6 +21,20 @@ The entire project is encapsulated in a namespace named `cps`.
 | SHOWPAGE    | const string | "showpage" |
 | INCH        | const double | 72.0 |
 
+## Class Heirarchy
+
++ Shape
+  * Circle
+  * Rectangle
+  * Spacer
+  * Polygon
+    - Triangle
+    - Square
+  * CompoundShape
+    - LayeredShapes
+    - HorizontalShapes
+    - VerticalShapes
+
 ## Shape
 
 Is an abstract class.
