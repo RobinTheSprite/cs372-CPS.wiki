@@ -42,37 +42,55 @@ Defines a scoped name spcifier
 
 Inherits from Shape.
 
-Constructor takes a radius.
+Constructor `explicit Circle(double radius);`
 
-Overrides all of Shape's member functions.
-
-### Rectangle and Spacer
+### Rectangle
 
 Inherits from Shape.
 
-Constructors take a width and a height.
+Constructor `explicit Rectangle(double width, double height);`
+
+### Spacer
+
+Inherits from Shape.
+
+Constructor `explicit Spacer(double width, double height);`
 
 ### Polygon
 
 Inherits from Shape.
 
-Constructor takes number of sides and side length.
+Constructor `Polygon(int numSides, double sideLength);`
 
-### Triangle and Square
+### Triangle
 
 Inherits from Polygon.
 
-Constructor takes a side length.
+Constructor `Triangle(double sideLength);`
+
+### Square
+
+Inherits from Polygon
+
+Constructor `Square(double sideLength);`
 
 ### Rotated
 
 Inherits from Shape.
 
+Constructor `Rotated(Shape_ptr originalShape, int degrees);`
+
+### Scaled
+
+Inherits from shape.
+
+Constructor `Rotated(Shape &originalShape, int degrees);`
+
 ### Skyline
 
 Inherits from Shape.
 
-Constructor takes the number of buildings.
+Constructor `Skyline(int numBuildings);`
 
 ## CompoundShape
 
@@ -101,13 +119,20 @@ Overrides set_height and set_width to do nothing.
 
 Makes get_width and get_height pure virtual functions.
 
-### LayeredShapes, HorizontalShapes, and VerticalShapes
+### LayeredShapes
 
-Constructor takes a vector of unique_ptrs to Shapes(vector<Shape_ptr>).
+Inherits from CompoundShape
 
+Constructor `explicit LayeredShapes(std::vector<Shape_ptr> shapes = {});`
 
-### Scaled
+### HorizontalShapes
 
-Inherits from CompoundShape.
+Inherits from CompoundShape
 
-Constructor takes a pointer to a compound shape (`unique_ptr<CompoundShape>` or `shared_ptr<CompoundShape>`)
+Constructor `explicit HorizontalShapes(std::vector<Shape_ptr> shapes = {});`
+
+### VerticalShapes
+
+Inherits from CompoundShape
+
+Constructor `explicit VerticalShapes(std::vector<Shape_ptr> shapes = {});`
